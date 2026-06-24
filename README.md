@@ -1,6 +1,12 @@
-# Design Direct-to-Supabase
+# Supabase Skills
 
-Direct-to-Supabase構成の設計とセキュリティレビューを支援するAgent Skillです。
+Supabaseを安全に設計・運用するためのAgent Skills集です。
+
+## Skills
+
+### `design-direct-to-supabase`
+
+Direct-to-Supabase構成の設計とセキュリティレビューを支援します。
 
 単純なCRUDや行単位の認可はRLSへ任せ、複雑な読み取り、トランザクション、状態遷移、外部連携をView、RPC、Edge Functions、BFFのどこへ配置するか判断します。
 
@@ -18,7 +24,7 @@ Supabase公式Skillsの一般的な製品知識やPostgres最適化を置き換�
 Codexへプロジェクト単位でインストールします。
 
 ```bash
-gh skill install 0xkohe/design-direct-to-supabase \
+gh skill install 0xkohe/supabase-skills \
   design-direct-to-supabase \
   --agent codex
 ```
@@ -26,16 +32,24 @@ gh skill install 0xkohe/design-direct-to-supabase \
 すべてのプロジェクトで使用する場合:
 
 ```bash
-gh skill install 0xkohe/design-direct-to-supabase \
+gh skill install 0xkohe/supabase-skills \
   design-direct-to-supabase \
   --agent codex \
   --scope user
 ```
 
+リポジトリ内のすべてのSkillをインストールする場合:
+
+```bash
+gh skill install 0xkohe/supabase-skills \
+  --all \
+  --agent codex
+```
+
 インストール前に内容を確認する場合:
 
 ```bash
-gh skill preview 0xkohe/design-direct-to-supabase \
+gh skill preview 0xkohe/supabase-skills \
   design-direct-to-supabase
 ```
 
@@ -56,7 +70,7 @@ gh skill list --agent codex
 リリースへ固定してインストールする場合:
 
 ```bash
-gh skill install 0xkohe/design-direct-to-supabase \
+gh skill install 0xkohe/supabase-skills \
   design-direct-to-supabase@v1.0.0 \
   --agent codex
 ```
@@ -88,4 +102,3 @@ gh skill install supabase/agent-skills \
 ```
 
 公式Skillsを製品仕様とPostgresの一般的なベストプラクティスに使い、このSkillをDirect-to-Supabase固有のアーキテクチャ判断に使います。
-# supabase-skills
