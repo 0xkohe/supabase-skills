@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Direct-to-Supabase"
+  short_description: "Design and review secure Direct-to-Supabase systems"
+  default_prompt: "Use $design-direct-to-supabase to review this Supabase architecture and recommend safe boundaries for RLS, views, RPCs, and Edge Functions."
